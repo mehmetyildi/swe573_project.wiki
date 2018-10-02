@@ -1,5 +1,5 @@
 ## 1. Create a new repository on command line
-echo "# swe573_project" >> README.md
+### echo "# swe573_project" >> README.md
 ### git init
 ### git add README.md
 ### git commit -m "first commit"
