@@ -7,6 +7,7 @@ Twitter API is a powerful api that helps programmers to reach twitter data and d
 * Enterprise APIs
 * Ads APIs
 * Twitter for websites
+
 Integrating with nearly all of the Twitter APIs requires the creation of a Twitter app and the generation of consumer keys and access tokens. The only exception to this are the enterprise search, batched historical, and streaming APIs. 
 The data provided by Twitter APIs are made up of data objects and their attributes rendered in JavaScript Object Notation (JSON)
 Tweet object: Tweets are the basic atomic building block of all things Twitter.
