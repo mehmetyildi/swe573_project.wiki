@@ -5,7 +5,7 @@
 
 **1.1.1. Authentication:** Authentication shall be a simple Twitter Authentication. The application assumes that the social media admin has an active twitter account.
 
-**1.1.2. Filter Tweets:** The user (social media admin will be referred as user in this document) determines the filters on an interface and the application shall filter the tweets according to the filters.
+**1.1.2. Filter Tweets:** The user (social media admin will be referred as user in this document) determines the filters on an interface and the application shall filter the tweets according to the filters. The already tweeted (replied) tweets shall be shown with the users tweet if possible, or alternatively these tweets shall be hidden or marked as tweeted.
 
 **1.1.2.1. Get Filters:** The user determines the location and the keywords of the filter. These filters will be supplied once and shall be stored for further use, however, shall be possible to edit if the user desires. The filter also have a time frame.
 
