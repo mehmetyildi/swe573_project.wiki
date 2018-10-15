@@ -11,8 +11,8 @@
 
 **1.1.2.1.1. Get Location:** The application shall accept only area locations such as "Kadikoy/Istanbul" (the geolocation will not be accepted) and the user can enter any number of locations.
 
-**1.1.2.1.2: Get Keywords:** The application shall accept the keywords one by one and the user can enter any nubber of keywords.
+**1.1.2.1.2. Get Keywords:** The application shall accept the keywords one by one and the user can enter any nubber of keywords.
 
-**1.1.2.2: Filter Tweets:** The application will perform a filtering operation on the tweets according to given keywords and areas.
+**1.1.2.2. Filter Tweets:** The application will perform a filtering operation on the tweets according to given keywords and areas.
 
-**1.1.3. Reply Tweets: ** The application shall visualize the filtered tweets and provide a text area to let the user reply any tweets he/she desires.
+**1.1.3. Reply Tweets:** The application shall visualize the filtered tweets and provide a text area to let the user reply any tweets he/she desires.
