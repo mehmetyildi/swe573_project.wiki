@@ -7,7 +7,7 @@
 
 **1.1.2. Filter Tweets:** The user (social media admin will be referred as user in this document) determines the filters on an interface and the application shall filter the tweets according to the filters.
 
-**1.1.2.1. Get Filters:** The user determines the location and the keywords of the filter.
+**1.1.2.1. Get Filters:** The user determines the location and the keywords of the filter. These filters will be supplied once and shall be stored for further use, however, shall be possible to edit if the user desires.
 
 **1.1.2.1.1. Get Location:** The application shall accept only area locations such as "Kadikoy/Istanbul" (the geolocation will not be accepted) and the user can enter any number of locations.
 
