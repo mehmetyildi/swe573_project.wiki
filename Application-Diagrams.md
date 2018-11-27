@@ -9,7 +9,7 @@
 
 # 3. Sequence Diagram
 
-![Sequence Diagram](https://github.com/mehmetyildi/swe573_project/blob/master/Sequence.jpeg?raw=true)
+![Sequence Diagram](https://github.com/mehmetyildi/swe573_project/blob/master/573%20Squence.jpeg)
 
 # 4. Use-Case Diagram
 
