@@ -1,5 +1,5 @@
 1. Goal Model Abstraction
-![Project Requirements](https://github.com/mehmetyildi/swe573_project/blob/master/SWE574%20Requirements.png?raw=true)
+![Project Requirements](https://github.com/mehmetyildi/swe573_project/blob/master/project%20diagrams/SWE574%20Requirements.png?raw=true)
 
 **1.1. Guerrilla Marketing:** In this marketing style, the marketer hunts for the customers who needs their products. The twitter support for guerrilla marketing therefore, shall twitter authenticate the social media admin to the application, shell fetch the filtered tweets and shall have a interface to reply to the tweets that he/she desires.
 
