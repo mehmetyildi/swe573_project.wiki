@@ -40,12 +40,15 @@
 | Model the site            | 2 hrs         |3 hrs       |Documentation|
 | Research Social Django    | 1 hrs         |1 hrs       |Research     |
 | User Login development    | 3 hrs         |2 hrs       |Development  |
-| Login page design         | 0.5 hrs       |0.5 hrs     |Development  |
+
 
 
 ## 30 Oct-6 Nov 2018 
 |     Task                  | Expected      |Duration    |Type of Work |
 | --------------------------| ------------- |------------|-------------|
+| Login page design         | 0.5 hrs       |0.5 hrs     |Development  |
+| Filter pages design       | 0.5 hrs       |0.5 hrs     |Development  |
+| tweet_list page design    | 0.5 hrs       |0.5 hrs     |Development  |
 | Filter pages design       | 3 hrs         |2 hrs       |Development  |
 | Filter I/O functions      | 4 hrs         |3 hrs       |Development  |
 
@@ -53,6 +56,7 @@
 ## 6-13 Nov 2018 
 |     Task                  | Expected      |Duration    |Type of Work |
 | --------------------------| ------------- |------------|-------------|
+| Twitter Authentication    | 3 hrs         |3 hrs       |Development  |
 | Research Tweepy           | 3 hrs         |3 hrs       |Research     |
 | Try some twitter queries  | 2 hrs         |3 hrs       |Research     |
 
@@ -60,15 +64,17 @@
 ## 13-20 Nov 2018 
 |     Task                  | Expected      |Duration    |Type of Work |
 | --------------------------| ------------- |------------|-------------|
-| Javascript codes to filter| 3 hrs         |7 hrs       |Development  |
-| Flter update pages        | 1 hrs         |1 hrs       |Development  |
+| Filter create pages       | 3 hrs         |3 hrs       |Development  |
+| Filter update pages       | 1 hrs         |1 hrs       |Development  |
 
 
 ## 20-27 Nov 2018 
 |     Task                  | Expected      |Duration    |Type of Work |
 | --------------------------| ------------- |------------|-------------|
 | tweet_fetch functionality | 4 hrs         |5 hrs       |Development  |
-| tweet_list page design    | 0.5 hrs       |0.5 hrs     |Development  |
+| recommender               | 2 hrs         |2 hrs       |Development  |
+| Show recommendation       | 2 hrs         |2 hrs       |Development  |
+
 
 
 ## 27 Nov -4 Dec 2018 
@@ -83,6 +89,5 @@
 |     Task                  | Expected      |Duration    |Type of Work |
 | --------------------------| ------------- |------------|-------------|
 | Report_tweet function     | 3 hrs         |2 hrs       |Development  |
-| Recommender.py            | 3 hrs         |3 hrs       |Development  |
 | delete_reply function     | 0,5 hrs       |0,5 hrs     |Development  |
 | increment deployment      | 1 hrs         |1 hrs       |Deployment   |
