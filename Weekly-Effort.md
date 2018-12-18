@@ -32,7 +32,7 @@
 | --------------------------| ------------- |------------|-------------|
 | Research django framework | 3 hrs         |5 hrs       |Research     |
 | Req. Elicitation          | 1,5 hrs       |2 hrs       |Documentation|
-
+| Model the site            | 2 hrs         |3 hrs       |Documentation
 
 ## 23-30 Oct 2018 
 |     Task                  | Expected      |Duration    |Type of Work |
