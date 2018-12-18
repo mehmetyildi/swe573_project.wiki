@@ -1,5 +1,5 @@
 1. Goal Model Abstraction
-![https://github.com/mehmetyildi/swe573_project/blob/master/project%20diagrams/SWE574%20Requirements.jpeg](Project Requirements)
+![](https://github.com/mehmetyildi/swe573_project/blob/master/project%20diagrams/SWE574%20Requirements.jpeg)
 
 **1.1. Guerrilla Marketing:** In this marketing style, the marketer hunts for the customers who needs their products. The twitter support for guerrilla marketing therefore, shall twitter authenticate the social media admin to the application, shell fetch the filtered tweets and shall have a interface to reply to the tweets that he/she desires.
 
@@ -7,11 +7,7 @@
 
 **1.1.2. Filter Tweets:** The user (social media admin will be referred as user in this document) determines the filters on an interface and the application shall filter the tweets according to the filters. The already tweeted (replied) tweets shall be shown with the users tweet if possible, or alternatively these tweets shall be hidden or marked as tweeted.
 
-**1.1.2.1. Get Filters:** The user determines the location and the keywords of the filter. These filters will be supplied once and shall be stored for further use, however, shall be possible to edit if the user desires. The filter also have a time frame.
-
-* Default: Yesterday
-
-* Options: Today(Intended to be used on Friday evening), Last 2 Days (Intended to use on Monday's) and Last 3 days (In case the user didn't use the application Friday evening)
+**1.1.2.1. Get Filters:** The user determines the location and the keywords of the filter. These filters will be supplied once and shall be stored for further use, however, shall be possible to edit if the user desires. 
 
 **1.1.2.1.1. Get Location:** The application shall accept only area locations such as "Kadikoy/Istanbul" (the geolocation will not be accepted) and the user can enter any number of locations.
 
@@ -19,4 +15,16 @@
 
 **1.1.2.2. Filter Tweets:** The application will perform a filtering operation on the tweets according to given keywords and areas.
 
-**1.1.3. Reply Tweets:** The application shall visualize the filtered tweets and provide a text area to let the user reply any tweets he/she desires.
+**1.1.2.3. Recommend Area and Keywords: The system shall provide area and keyword recommendations to user when he/she first creates areas and keywords.
+
+**1.1.2.3.1. Recommend Keywords: System shall keep the hit values of keywords of replied tweets in relation to markets and prepare a recommendation of top 5 hits. System shall show the recommendation on filter create page.
+
+**1.1.2.3.2. Recommend Areas: System shall keep the hit values of areas of replied tweets in relation to market location and prepare a recommendation of top 5 hits. System shall show the recommendation on filter create page.
+
+**1.1.3. Interact with Tweets:** The application shall visualize the filtered tweets and provide report, reply and delete reply functionality.
+
+**1.1.3.1. Reply Tweets: System shall provide a text area below every tweet for user to reply the shown tweets.
+
+**1.1.3.2. Report Tweets: System shall provide a button below every tweet for user to report a tweet if he/she thinks it is not useful for the market needs.
+
+**1.1.3.2. Delete Replies: System shall provide a button below every reply tweet of active user to delete the tweets he/she replied before.
