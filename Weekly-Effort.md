@@ -32,11 +32,12 @@
 | --------------------------| ------------- |------------|-------------|
 | Research django framework | 3 hrs         |5 hrs       |Research     |
 | Req. Elicitation          | 1,5 hrs       |2 hrs       |Documentation|
-| Model the site            | 2 hrs         |3 hrs       |Documentation
+
 
 ## 23-30 Oct 2018 
 |     Task                  | Expected      |Duration    |Type of Work |
 | --------------------------| ------------- |------------|-------------|
+| Model the site            | 2 hrs         |3 hrs       |Documentation|
 | Research Social Django    | 1 hrs         |1 hrs       |Research     |
 | User Login development    | 3 hrs         |2 hrs       |Development  |
 | Login page design         | 0.5 hrs       |0.5 hrs     |Development  |
