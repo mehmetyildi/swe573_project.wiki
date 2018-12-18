@@ -15,16 +15,16 @@
 
 **1.1.2.2. Filter Tweets:** The application will perform a filtering operation on the tweets according to given keywords and areas.
 
-**1.1.2.3. Recommend Area and Keywords: The system shall provide area and keyword recommendations to user when he/she first creates areas and keywords.
+**1.1.2.3. Recommend Area and Keywords:** The system shall provide area and keyword recommendations to user when he/she first creates areas and keywords.
 
-**1.1.2.3.1. Recommend Keywords: System shall keep the hit values of keywords of replied tweets in relation to markets and prepare a recommendation of top 5 hits. System shall show the recommendation on filter create page.
+**1.1.2.3.1. Recommend Keywords:** System shall keep the hit values of keywords of replied tweets in relation to markets and prepare a recommendation of top 5 hits. System shall show the recommendation on filter create page.
 
-**1.1.2.3.2. Recommend Areas: System shall keep the hit values of areas of replied tweets in relation to market location and prepare a recommendation of top 5 hits. System shall show the recommendation on filter create page.
+**1.1.2.3.2. Recommend Areas:** System shall keep the hit values of areas of replied tweets in relation to market location and prepare a recommendation of top 5 hits. System shall show the recommendation on filter create page.
 
 **1.1.3. Interact with Tweets:** The application shall visualize the filtered tweets and provide report, reply and delete reply functionality.
 
-**1.1.3.1. Reply Tweets: System shall provide a text area below every tweet for user to reply the shown tweets.
+**1.1.3.1. Reply Tweets:** System shall provide a text area below every tweet for user to reply the shown tweets.
 
-**1.1.3.2. Report Tweets: System shall provide a button below every tweet for user to report a tweet if he/she thinks it is not useful for the market needs.
+**1.1.3.2. Report Tweets:** System shall provide a button below every tweet for user to report a tweet if he/she thinks it is not useful for the market needs.
 
-**1.1.3.2. Delete Replies: System shall provide a button below every reply tweet of active user to delete the tweets he/she replied before.
+**1.1.3.2. Delete Replies:** System shall provide a button below every reply tweet of active user to delete the tweets he/she replied before.
