@@ -31,8 +31,13 @@
 
 # 2. Non-Functional Requirements
 **2.1.** The system shall be a web based application
+
 **2.2.** The system shall be up all the times.
+
 **2.3.** The system shall be easy to use for average internet user.
+
 **2.4.** The system shall use Twitter API.
+
 **2.5.** The system shall ask for read and write permission from the user during registration.
+
 **2.6.** The area, market and keyword inputs shall be select inputs but the system shall allow user to enter new keyword that doesn't exist in the database if he/she desires.
