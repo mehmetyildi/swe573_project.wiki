@@ -14,3 +14,6 @@
 # 4. Use-Case Diagram
 
 ![Use-Case Diagram](https://github.com/mehmetyildi/swe573_project/blob/master/project%20diagrams/usecase.jpeg?raw=true)
+
+
+Tool used: https://www.lucidchart.com
